@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Parth</string>
+    <string name="app_title_bilingual">Parth / पार्थ</string>
+    <string name="app_subtitle_en">Bilingual offline study and practice guide. No AI or account required.</string>
+    <string name="app_subtitle_hi">हिंदी-अंग्रेज़ी में ऑफलाइन अध्ययन और अभ्यास। AI या खाते की आवश्यकता नहीं।</string>
+    <string name="offline_badge">Offline</string>
+
+    <string name="tab_practice_en">Practice</string>
+    <string name="tab_practice_hi">अभ्यास</string>
+    <string name="tab_vedas_en">Vedas</string>
+    <string name="tab_vedas_hi">वेद</string>
+    <string name="tab_media_en">Media</string>
+    <string name="tab_media_hi">मीडिया</string>
+
+    <string name="practice_heading_en">Daily practice</string>
+    <string name="practice_heading_hi">दैनिक अभ्यास</string>
+    <string name="practice_intro_en">A small, optional routine inspired by classical yoga texts. These are gentle introductions, not a complete traditional training or health treatment.</string>
+    <string name="practice_intro_hi">शास्त्रीय योग ग्रंथों से प्रेरित एक छोटा, वैकल्पिक अभ्यास। यह शुरुआती परिचय है, पूर्ण पारंपरिक प्रशिक्षण या चिकित्सा नहीं।</string>
+    <string name="practice_safety_heading_en">Safety</string>
+    <string name="practice_safety_heading_hi">सावधानी</string>
+    <string name="practice_safety_en">Keep breathing natural; do not force breath retention, painful postures, or strenuous practice. Stop if you feel unwell. For health concerns, ask a qualified clinician; learn advanced practices from a qualified teacher.</string>
+    <string name="practice_safety_hi">श्वास को स्वाभाविक रखें; श्वास रोकने, दर्दनाक आसन या कठिन अभ्यास के लिए ज़ोर न लगाएँ। अस्वस्थ लगे तो रुकें। स्वास्थ्य संबंधी प्रश्नों के लिए योग्य चिकित्सक और उन्नत अभ्यास के लिए योग्य शिक्षक से सलाह लें।</string>
+    <string name="practice_reset_today">Reset today</string>
+    <string name="practice_timer_start">Start timer / समय शुरू</string>
+    <string name="practice_timer_pause">Pause / रोकें</string>
+    <string name="practice_timer_resume">Resume / जारी रखें</string>
+    <string name="practice_timer_reset">Reset / पुनः</string>
+    <string name="practice_timer_done">Mark complete / पूर्ण चिह्नित करें</string>
+    <string name="practice_timer_close">Close</string>
+
+    <string name="vedas_heading_en">Veda study guide</string>
+    <string name="vedas_heading_hi">वेद अध्ययन</string>
+    <string name="vedas_intro_en">Explore introductory notes on all four Vedas. This is a study roadmap, not the complete Vedic corpus: texts, recensions, translations, and commentaries are extensive and differ by tradition.</string>
+    <string name="vedas_intro_hi">चारों वेदों का प्रारंभिक परिचय पढ़ें। यह संपूर्ण वैदिक साहित्य नहीं है; ग्रंथ, शाखाएँ, अनुवाद और भाष्य विस्तृत हैं तथा परंपराओं में भिन्न हो सकते हैं।</string>
+    <string name="vedas_search_hint">Search / खोजें</string>
+    <string name="vedas_clear_search">Clear search</string>
+    <string name="vedas_no_results_en">No matching lessons.</string>
+    <string name="vedas_no_results_hi">कोई पाठ नहीं मिला।</string>
+    <string name="vedas_mark_read">Mark studied / पढ़ा गया</string>
+    <string name="vedas_marked_read">Studied / अध्ययन पूर्ण</string>
+    <string name="vedas_open_reader">Read note / पढ़ें</string>
+
+    <string name="media_heading_en">Offline audio &amp; video</string>
+    <string name="media_heading_hi">ऑफलाइन ऑडियो और वीडियो</string>
+    <string name="media_intro_en">Import media files from your device. Parth copies them into private app storage so they remain available offline. Only add media you have permission to use; no recordings are bundled with this app.</string>
+    <string name="media_intro_hi">अपने डिवाइस से मीडिया फ़ाइलें जोड़ें। पार्थ उन्हें ऐप के निजी स्टोरेज में कॉपी करता है ताकि वे ऑफलाइन चलें। केवल वही सामग्री जोड़ें जिसका उपयोग करने की अनुमति हो; इस ऐप में रिकॉर्डिंग शामिल नहीं हैं।</string>
+    <string name="media_import_cta">Import audio/video / मीडिया जोड़ें</string>
+    <string name="media_empty_en">No media saved yet.</string>
+    <string name="media_empty_hi">अभी कोई मीडिया सेव नहीं है।</string>
+    <string name="media_empty_hint">Tap the button above to import personal audio chants, talks, or study videos for offline playback.</string>
+    <string name="media_type_audio">Audio / ऑडियो</string>
+    <string name="media_type_video">Video / वीडियो</string>
+    <string name="media_listen">Listen / सुनें</string>
+    <string name="media_watch">Watch / देखें</string>
+    <string name="media_remove">Remove / हटाएँ</string>
+    <string name="media_remove_title">Remove saved media?</string>
+    <string name="media_remove_body">This removes the offline copy from Parth\'s private storage. Your original file on the device stays untouched.</string>
+    <string name="media_remove_confirm">Remove / हटाएँ</string>
+    <string name="media_cancel">Cancel / रद्द करें</string>
+    <string name="media_status_invalid">Choose an audio or video file. / ऑडियो या वीडियो फ़ाइल चुनें।</string>
+    <string name="media_status_no_picker">No file picker is available on this device.</string>
+    <string name="media_status_copying">Copying to private offline storage…</string>
+    <string name="media_status_saved">Saved offline / ऑफलाइन सेव किया गया</string>
+    <string name="media_status_removed">Removed from offline storage / हटा दिया गया</string>
+    <string name="media_status_copy_failed">Could not copy the selected file. / फ़ाइल कॉपी नहीं हो सकी।</string>
+    <string name="media_status_playback_error">Could not play this media file. / यह मीडिया फ़ाइल नहीं चल सकी।</string>
+    <string name="media_now_playing">Now playing</string>
+    <string name="media_stop">Stop playback</string>
+    <string name="media_pause">Pause playback</string>
+    <string name="media_play">Play audio</string>
+    <string name="media_close_video">Close video player</string>
+    <string name="media_privacy_note">Private local storage only · No cloud upload</string>
+
+    <string name="lang_mode_both">EN+हिं</string>
+    <string name="lang_mode_en">EN</string>
+    <string name="lang_mode_hi">हिं</string>
+
+    <string name="cd_practice_hero">Peaceful sunlit sandstone courtyard with reflective water basin and lotus petal</string>
+    <string name="cd_vedas_hero">Ancient bound palm-leaf manuscripts beside a glowing brass oil lamp</string>
+    <string name="cd_media_empty">Minimalist wooden tanpura beside linen cloth and brass singing bowl</string>
+    <string name="cd_bookmark">Bookmark lesson</string>
+    <string name="cd_bookmarked">Lesson bookmarked</string>
+    <string name="cd_timer">Open gentle practice timer</string>
+    <string name="cd_toggle_language">Change display language</string>
+    <string name="cd_close">Close</string>
+</resources>
