@@ -1,6 +1,6 @@
 {
-  "name": "Parth",
-  "description": "A bilingual English and Hindi offline guide for classical yoga practice, Veda study, and personal audio/video media.",
+  "name": "ClipSpark",
+  "description": "YouTube clip SEO studio for titles, hooks, hashtags, saved packs, and live draft audits.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#FF4252" />
+  <meta name="description" content="ClipSpark — Cross-platform clip SEO studio for YouTube Shorts, Instagram Reels, and TikTok with live draft audits and offline Vault." />
+  <title>ClipSpark — Clip SEO Studio</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>⚡ ClipSpark</h1>
+      <p class="subtitle">Shorts · Reels · TikTok SEO Studio (PWA)</p>
+    </div>
+    <div class="topbar-actions">
+      <button id="lockBtn" class="ghost-btn lock-pill" type="button" aria-label="App lock settings">Unlock / Lock</button>
+      <button id="installBtn" class="pill hidden" type="button">Install App</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="notice">
+      <strong>Sample Preview Mode:</strong> Live Gemini AI generation requires connecting a backend or enabling Firebase AI Logic in the Android app. Cross-platform SEO auditing and Vault saving work 100% offline.
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="create" type="button">Create</button>
+      <button class="tab" data-tab="audit" type="button">SEO Audit</button>
+      <button class="tab" data-tab="vault" type="button">Vault</button>
+    </nav>
+
+    <section id="panel-create" class="panel active">
+      <div class="card">
+        <h2>Build a Cross-Platform Clip Pack</h2>
+        <label>Video title or topic
+          <input id="topicInput" type="text" placeholder="e.g. I Tried $1 vs $1000 Street Food" />
+        </label>
+        <label>Source video URL (optional)
+          <input id="urlInput" type="url" placeholder="https://youtube.com/watch?v=..." />
+        </label>
+        <label>Key moment / transcript snippet
+          <textarea id="notesInput" rows="2" placeholder="Paste the funniest or highest-value 30 seconds..."></textarea>
+        </label>
+        <div class="row">
+          <label>Primary platform
+            <select id="platformSelect">
+              <option value="Shorts">YouTube Shorts</option>
+              <option value="Reels">Instagram Reels</option>
+              <option value="TikTok">TikTok</option>
+            </select>
+          </label>
+          <label>Hook style
+            <select id="styleSelect">
+              <option value="Curiosity">Curiosity</option>
+              <option value="High Energy">High Energy</option>
+              <option value="Value / Tip">Value / Tip</option>
+              <option value="Story Arc">Story Arc</option>
+            </select>
+          </label>
+        </div>
+        <button id="generateBtn" class="primary-btn" type="button">Build Pack for All 3 Platforms</button>
+      </div>
+      <div id="createOutput"></div>
+    </section>
+
+    <section id="panel-audit" class="panel">
+      <div class="card">
+        <div class="audit-head">
+          <h2>Live Clip SEO Audit</h2>
+          <div id="auditScore" class="score-badge">0</div>
+        </div>
+        <label>Target platform
+          <select id="auditPlatform">
+            <option value="Shorts">YouTube Shorts (3–5 tags)</option>
+            <option value="Reels">Instagram Reels (3–6 tags)</option>
+            <option value="TikTok">TikTok (3–5 tags)</option>
+          </select>
+        </label>
+        <label>Draft title
+          <input id="auditTitle" type="text" placeholder="Write your clip title..." />
+        </label>
+        <label>Draft description
+          <textarea id="auditDesc" rows="3" placeholder="Include your primary keyword in the first 125 chars..."></textarea>
+        </label>
+        <label>Hashtags
+          <input id="auditTags" type="text" value="#shorts #youtubeclips #highlights" />
+        </label>
+        <ul id="auditChecks" class="checks"></ul>
+      </div>
+    </section>
+
+    <section id="panel-vault" class="panel">
+      <div class="card">
+        <h2>Saved Clip Vault</h2>
+        <div id="vaultList"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lockOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="lockOverlayTitle">
+    <div class="modal-card lock-card">
+      <div class="lock-icon" aria-hidden="true">🔒</div>
+      <h2 id="lockOverlayTitle">ClipSpark Locked</h2>
+      <p class="meta">Enter your private PIN to access saved clips and audits.</p>
+      <label class="lock-field">PIN (4–8 digits)
+        <input id="unlockPinInput" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="••••" />
+      </label>
+      <p id="unlockPinError" class="error-text hidden" role="alert"></p>
+      <button id="unlockPinBtn" class="primary-btn" type="button">Unlock</button>
+      <p class="meta">Stored locally as a salted hash. Clear browser site data to reset if forgotten.</p>
+    </div>
+  </div>
+
+  <div id="lockModal" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="lockModalTitle">
+    <div class="modal-card">
+      <h2 id="lockModalTitle">Private App Lock</h2>
+      <p id="lockModalDesc" class="meta">Set a 4–8 digit PIN so only you can open ClipSpark in this browser.</p>
+      <button id="lockNowBtn" class="ghost-btn hidden" style="width:100%;margin:10px 0" type="button">🔒 Lock Now</button>
+      <label id="currentPinWrap" class="hidden">Current PIN
+        <input id="currentPinInput" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="Current PIN" />
+      </label>
+      <label>New PIN (4–8 digits)
+        <input id="newPinInput" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="4–8 digits" />
+      </label>
+      <label>Confirm new PIN
+        <input id="confirmPinInput" type="password" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="Re-enter PIN" />
+      </label>
+      <p id="lockModalError" class="error-text hidden" role="alert"></p>
+      <div class="actions">
+        <button id="savePinBtn" class="primary-btn" style="flex:1;margin:0" type="button">Save PIN</button>
+        <button id="cancelLockBtn" class="ghost-btn" type="button">Cancel</button>
+      </div>
+      <button id="removePinBtn" class="danger-link hidden" type="button">Remove PIN</button>
+      <p class="meta" style="margin:8px 0 0">Stored locally as a salted hash. Clear browser site data to reset if forgotten.</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

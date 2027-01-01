@@ -1,0 +1,24 @@
+{
+  "name": "ClipSpark — Shorts, Reels & TikTok SEO Studio",
+  "short_name": "ClipSpark",
+  "description": "Cross-platform clip SEO studio for YouTube Shorts, Instagram Reels, and TikTok with hooks, captions, live draft audits, and offline Vault.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0D0F14",
+  "theme_color": "#FF4252",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

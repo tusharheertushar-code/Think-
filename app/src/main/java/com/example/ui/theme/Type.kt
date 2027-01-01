@@ -8,139 +8,87 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 import com.example.R
 
-val LoraFontFamily = FontFamily(
-    Font(R.font.lora, FontWeight.Normal),
-    Font(R.font.lora, FontWeight.Medium),
-    Font(R.font.lora, FontWeight.SemiBold),
-    Font(R.font.lora, FontWeight.Bold),
+val ChakraPetchFamily = FontFamily(
+    Font(R.font.chakra_petch, FontWeight.Normal),
+    Font(R.font.chakra_petch, FontWeight.Medium),
+    Font(R.font.chakra_petch, FontWeight.SemiBold),
+    Font(R.font.chakra_petch, FontWeight.Bold),
 )
 
-val PlusJakartaSansFamily = FontFamily(
+val BodySansFamily = FontFamily(
     Font(R.font.plus_jakarta_sans, FontWeight.Normal),
     Font(R.font.plus_jakarta_sans, FontWeight.Medium),
     Font(R.font.plus_jakarta_sans, FontWeight.SemiBold),
     Font(R.font.plus_jakarta_sans, FontWeight.Bold),
 )
 
-val DevanagariSerifFamily = FontFamily(
-    Font(R.font.noto_serif_devanagari, FontWeight.Normal),
-    Font(R.font.noto_serif_devanagari, FontWeight.Medium),
-    Font(R.font.noto_serif_devanagari, FontWeight.SemiBold),
-    Font(R.font.noto_serif_devanagari, FontWeight.Bold),
-)
-
 val Typography = Typography(
+    displayLarge = TextStyle(
+        fontFamily = ChakraPetchFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 46.sp,
+        lineHeight = 50.sp,
+        letterSpacing = 1.5.sp,
+    ),
     displaySmall = TextStyle(
-        fontFamily = LoraFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 32.sp,
-        lineHeight = 40.sp,
-        letterSpacing = (-0.25).sp,
+        fontFamily = ChakraPetchFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 30.sp,
+        lineHeight = 36.sp,
+        letterSpacing = 1.sp,
     ),
     headlineMedium = TextStyle(
-        fontFamily = LoraFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 26.sp,
-        lineHeight = 34.sp,
-        letterSpacing = 0.sp,
-    ),
-    headlineSmall = TextStyle(
-        fontFamily = LoraFontFamily,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 22.sp,
+        fontFamily = ChakraPetchFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 24.sp,
         lineHeight = 30.sp,
-        letterSpacing = 0.sp,
+        letterSpacing = 0.8.sp,
     ),
     titleLarge = TextStyle(
-        fontFamily = LoraFontFamily,
+        fontFamily = ChakraPetchFamily,
         fontWeight = FontWeight.SemiBold,
         fontSize = 20.sp,
-        lineHeight = 27.sp,
-        letterSpacing = 0.sp,
+        lineHeight = 26.sp,
+        letterSpacing = 0.6.sp,
     ),
     titleMedium = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
+        fontFamily = ChakraPetchFamily,
         fontWeight = FontWeight.SemiBold,
         fontSize = 16.sp,
-        lineHeight = 23.sp,
-        letterSpacing = 0.1.sp,
-    ),
-    titleSmall = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.SemiBold,
-        fontSize = 14.sp,
-        lineHeight = 20.sp,
-        letterSpacing = 0.1.sp,
-    ),
-    bodyLarge = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Normal,
-        fontSize = 15.sp,
-        lineHeight = 23.sp,
-        letterSpacing = 0.15.sp,
+        lineHeight = 22.sp,
+        letterSpacing = 0.4.sp,
     ),
     bodyMedium = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Normal,
-        fontSize = 14.sp,
-        lineHeight = 21.sp,
-        letterSpacing = 0.15.sp,
-    ),
-    bodySmall = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Normal,
-        fontSize = 12.sp,
-        lineHeight = 18.sp,
-        letterSpacing = 0.2.sp,
-    ),
-    labelLarge = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.SemiBold,
+        fontFamily = BodySansFamily,
+        fontWeight = FontWeight.Medium,
         fontSize = 14.sp,
         lineHeight = 20.sp,
-        letterSpacing = 0.1.sp,
+    ),
+    bodySmall = TextStyle(
+        fontFamily = BodySansFamily,
+        fontWeight = FontWeight.Normal,
+        fontSize = 12.sp,
+        lineHeight = 17.sp,
+    ),
+    labelLarge = TextStyle(
+        fontFamily = ChakraPetchFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 14.sp,
+        lineHeight = 18.sp,
+        letterSpacing = 0.8.sp,
     ),
     labelMedium = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Medium,
+        fontFamily = ChakraPetchFamily,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 12.sp,
         lineHeight = 16.sp,
-        letterSpacing = 0.3.sp,
+        letterSpacing = 0.6.sp,
     ),
     labelSmall = TextStyle(
-        fontFamily = PlusJakartaSansFamily,
-        fontWeight = FontWeight.Medium,
-        fontSize = 11.sp,
-        lineHeight = 15.sp,
-        letterSpacing = 0.35.sp,
+        fontFamily = ChakraPetchFamily,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 10.sp,
+        lineHeight = 13.sp,
+        letterSpacing = 0.7.sp,
     ),
-)
-
-// Dedicated Devanagari text styles for crisp Hindi script proportions
-val HindiTitleLarge = TextStyle(
-    fontFamily = DevanagariSerifFamily,
-    fontWeight = FontWeight.SemiBold,
-    fontSize = 19.sp,
-    lineHeight = 28.sp,
-)
-
-val HindiTitleMedium = TextStyle(
-    fontFamily = DevanagariSerifFamily,
-    fontWeight = FontWeight.Medium,
-    fontSize = 16.sp,
-    lineHeight = 25.sp,
-)
-
-val HindiBodyMedium = TextStyle(
-    fontFamily = DevanagariSerifFamily,
-    fontWeight = FontWeight.Normal,
-    fontSize = 14.5.sp,
-    lineHeight = 24.sp,
-)
-
-val HindiBodySmall = TextStyle(
-    fontFamily = DevanagariSerifFamily,
-    fontWeight = FontWeight.Normal,
-    fontSize = 13.sp,
-    lineHeight = 21.sp,
 )

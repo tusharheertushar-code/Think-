@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Parth"
+rootProject.name = "ClipSpark"
 
 include(":app")
